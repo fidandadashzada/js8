@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task8</title>
+    <style>
+        .butonlar{display: flex; align-items: center; justify-content: flex-start; gap: 20px;}
+    </style>
+</head>
+<body>
+    <h1>Array Manipulation with Input</h1>
+    <p>Daxil Etmek ucun eded: <input type="text" id="n" placeholder="Bir eded daxil edin"> <button onclick="elave()">Elave et</button></p>
+    <h2>Array veziyyeti</h2>
+    <h3 id="massiv"></h3>
+    <div class="butonlar">
+        <button onclick="baslangicelave()">Baslangicina elave et</button>
+        <button onclick="baslangicsil()">Ilk elementi sil</button>
+        <button onclick="sonsil()">Son elementi sil</button>
+        <button onclick="sonelave()">Sonuna elave et</button>
+        <button onclick="deyis()">Splice deyisiklik et</button>
+        <button>Slice ile Kopyala</button>
+    </div>
+    <h2>Emeliyyat neticesi</h2>
+    <p>Array neticesi: <span id="son"></span></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
